@@ -55,7 +55,7 @@ const WhatIsJumpstartSection = () => (
       <div className="flex items-center justify-center">
         <FlipCard
           backImg="/back.jpg"
-          frontImg="https://cards.scryfall.io/display/front/8/0/80c5226d-1b6b-4bc9-9aaf-56eaf728a47c.webp"
+          frontImg="https://cards.scryfall.io/display/front/6/2/625540a7-5bf4-4168-9a66-fa8a74306b59.webp"
           size={200}
         />
       </div>

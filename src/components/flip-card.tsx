@@ -30,7 +30,7 @@ export const FlipCard: React.FC<FlipCardProps> = ({
       style={{ width: `${size}px` }}
     >
       <div
-        className="relative h-full w-full transform-gpu animate-flip-spin transition-transform"
+        className="relative h-full w-full transform-gpu animate-flip-spin transition-transform motion-reduce:animate-none"
         style={{
           animationDuration: `${speed}s`,
           animationDelay: `${delay}ms`,
